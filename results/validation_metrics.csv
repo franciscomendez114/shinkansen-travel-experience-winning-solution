@@ -1,0 +1,6 @@
+model,validation_accuracy,roc_auc,log_loss,threshold,selected_for_submission
+FT-Transformer,0.9588,0.9939,,0.5000,false
+CatBoost,0.9575,0.9940,0.0986,0.5150,false
+FT-Transformer + CatBoost blend,0.9609,0.9946,0.0919,0.4936,true
+CatBoost + LightGBM + FT-Transformer stack,0.9608,0.9946,0.1077,0.5996,false
+
